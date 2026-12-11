@@ -21,7 +21,7 @@ All 11 BEXT Pirate Factions and 8 Criminal Syndicates get:
 - A full dialogue set, unique to each faction rep. 
 - A revised faction description field with lore from Sarna.
 
-![Example](/Example-Images/Pirates-Valkyrate.png) ![Example](/Example-Images/Criminal-Yakuza.png) ![Example](/Example-Images/Pirates-Antallos.png) ![Example](/Example-Images/Criminal-Yihzi.png)
+![Example](/Example-Images/Pirates-Aurigan.png) ![Example](/Example-Images/Pirates-Valkyrate.png) ![Example](/Example-Images/Criminal-Yakuza.png) ![Example](/Example-Images/Pirates-Antallos.png) ![Example](/Example-Images/Criminal-Yihzi.png)
 
 ### Minor Power Factions
 Every Minor Power faction receives: 
